@@ -7,6 +7,7 @@ from fastapi.staticfiles import StaticFiles
 
 from app.api import assistant, documents, search, timeline, upload
 from app.config.settings import settings
+from app.database.init_db import init_db
 
 
 app = FastAPI(
@@ -25,6 +26,12 @@ app.add_middleware(
 )
 
 
+# Create database tables on startup
+@app.on_event("startup")
+def startup():
+    init_db()
+
+
 # API routes
 app.include_router(upload.router)
 app.include_router(documents.router)
@@ -33,11 +40,10 @@ app.include_router(timeline.router)
 app.include_router(assistant.router)
 
 
-# Frontend location
+# Frontend
 FRONTEND_DIR = Path(__file__).resolve().parents[2] / "frontend"
 
 
-# Serve frontend CSS and JavaScript
 app.mount(
     "/css",
     StaticFiles(directory=FRONTEND_DIR / "css"),
@@ -51,13 +57,16 @@ app.mount(
 )
 
 
-# Serve the main frontend
 @app.get("/", include_in_schema=False)
 def serve_home():
     return FileResponse(FRONTEND_DIR / "index.html")
 
 
-# Serve frontend pages
+@app.get("/index.html", include_in_schema=False)
+def serve_index():
+    return FileResponse(FRONTEND_DIR / "index.html")
+
+
 @app.get("/pages/{page_name}", include_in_schema=False)
 def serve_page(page_name: str):
     return FileResponse(FRONTEND_DIR / "pages" / page_name)
