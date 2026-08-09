@@ -1,4 +1,4 @@
-const API_BASE_URL = "https://myjourney-zx56.onrender.com";
+const API_BASE_URL = "";
 
 async function apiRequest(endpoint, options = {}) {
     const response = await fetch(
