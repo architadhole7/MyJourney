@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Upload — MyJourney</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/upload.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <a href="/index.html" class="brand">
+            <span class="brand-mark">M</span>
+            <span>MyJourney</span>
+        </a>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="documents.html">Documents</a>
+            <a href="timeline.html">Journey</a>
+            <a href="assistant.html">Assistant</a>
+        </nav>
+
+        <a href="upload.html" class="nav-button">
+            Add Document
+        </a>
+
+    </header>
+
+
+    <main class="upload-page">
+
+        <div class="page-heading">
+            <span class="eyebrow">BUILD YOUR IDENTITY</span>
+
+            <h1>Add your journey.</h1>
+
+            <p>
+                Upload the documents that represent your academic
+                and professional growth.
+            </p>
+        </div>
+
+
+        <section class="upload-container">
+
+            <div class="drop-zone" id="dropZone">
+
+                <div class="upload-icon">
+                    ↑
+                </div>
+
+                <h2>Drop your document here</h2>
+
+                <p>
+                    or choose a file from your computer
+                </p>
+
+                <label class="file-button">
+                    Choose Document
+
+                    <input type="file" id="fileInput" accept=".pdf,.docx" hidden>
+                </label>
+
+                <span class="supported">
+                    PDF or DOCX
+                </span>
+
+            </div>
+
+
+            <div class="selected-file" id="selectedFile" hidden>
+                <div>
+                    <strong id="fileName"></strong>
+                    <span id="fileSize"></span>
+                </div>
+
+                <button id="uploadButton">
+                    Upload
+                </button>
+            </div>
+
+
+            <div class="upload-status" id="uploadStatus"></div>
+
+        </section>
+
+
+        <section class="document-types">
+
+            <h2>What can you upload?</h2>
+
+            <div class="type-grid">
+
+                <div class="type-card">
+                    <span>01</span>
+                    <h3>Certificates</h3>
+                    <p>
+                        Certifications and credentials you have earned.
+                    </p>
+                </div>
+
+                <div class="type-card">
+                    <span>02</span>
+                    <h3>Resume</h3>
+                    <p>
+                        Your current resume or CV.
+                    </p>
+                </div>
+
+                <div class="type-card">
+                    <span>03</span>
+                    <h3>Project Reports</h3>
+                    <p>
+                        Reports documenting your projects and work.
+                    </p>
+                </div>
+
+                <div class="type-card">
+                    <span>04</span>
+                    <h3>Internship Letters</h3>
+                    <p>
+                        Documents proving your internship experience.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="/js/api.js"></script>
+    <script src="/js/upload.js"></script>
+
+</body>
+
+</html>

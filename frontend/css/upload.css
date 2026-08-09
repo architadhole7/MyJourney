@@ -1,0 +1,164 @@
+.upload-page {
+    padding: 70px 7%;
+}
+
+.page-heading {
+    max-width: 700px;
+    margin-bottom: 45px;
+}
+
+.page-heading h1 {
+    font-size: 60px;
+    line-height: 1;
+    letter-spacing: -3px;
+    margin-bottom: 20px;
+}
+
+.page-heading p {
+    color: var(--muted);
+    font-size: 17px;
+}
+
+.upload-container {
+    max-width: 900px;
+}
+
+.drop-zone {
+    border: 2px dashed #d4d1c9;
+    background: white;
+    border-radius: 20px;
+    min-height: 360px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    transition: 0.2s;
+}
+
+.drop-zone.dragover {
+    border-color: var(--accent);
+    background: var(--soft);
+}
+
+.upload-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: var(--soft);
+    color: var(--accent);
+    display: grid;
+    place-items: center;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.drop-zone h2 {
+    margin-bottom: 8px;
+}
+
+.drop-zone p {
+    color: var(--muted);
+    margin-bottom: 25px;
+}
+
+.file-button {
+    display: inline-block;
+    padding: 12px 20px;
+    background: var(--accent);
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.supported {
+    color: #999;
+    font-size: 12px;
+    margin-top: 15px;
+}
+
+.selected-file {
+    margin-top: 20px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.selected-file strong,
+.selected-file span {
+    display: block;
+}
+
+.selected-file span {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 3px;
+}
+
+.selected-file button {
+    border: none;
+    background: var(--accent);
+    color: white;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.upload-status {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.document-types {
+    max-width: 1100px;
+    margin-top: 100px;
+}
+
+.document-types h2 {
+    margin-bottom: 25px;
+}
+
+.type-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.type-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 25px;
+}
+
+.type-card span {
+    color: var(--accent);
+    font-size: 12px;
+}
+
+.type-card h3 {
+    margin: 35px 0 10px;
+}
+
+.type-card p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+@media (max-width: 800px) {
+    .type-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+    .type-grid {
+        grid-template-columns: 1fr;
+    }
+}

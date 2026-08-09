@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Documents — MyJourney</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/documents.css">
+
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <a href="/index.html" class="brand">
+            <span class="brand-mark">M</span>
+            <span>MyJourney</span>
+        </a>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="documents.html">Documents</a>
+            <a href="timeline.html">Journey</a>
+            <a href="assistant.html">Assistant</a>
+        </nav>
+
+        <a href="upload.html" class="nav-button">
+            Add Document
+        </a>
+
+    </header>
+
+
+    <main class="simple-page">
+
+        <div class="page-heading">
+            <span class="eyebrow">YOUR DATA</span>
+
+            <h1>Your documents.</h1>
+
+            <p>
+                Every document you upload becomes part of your digital identity.
+            </p>
+        </div>
+
+
+        <div id="documentList" class="document-list">
+
+            <div class="loading">
+                Loading documents...
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <script src="/js/api.js"></script>
+    <script src="/js/documents.js"></script>
+
+</body>
+
+</html>

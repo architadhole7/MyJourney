@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Assistant — MyJourney</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/assistant.css">
+
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <a href="/index.html" class="brand">
+            <span class="brand-mark">M</span>
+            <span>MyJourney</span>
+        </a>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="documents.html">Documents</a>
+            <a href="timeline.html">Journey</a>
+            <a href="assistant.html">Assistant</a>
+        </nav>
+
+        <a href="upload.html" class="nav-button">
+            Add Document
+        </a>
+
+    </header>
+
+
+    <main class="assistant-page">
+
+        <div class="assistant-heading">
+
+            <span class="eyebrow">SMART RETRIEVAL</span>
+
+            <h1>
+                Ask your journey.
+            </h1>
+
+            <p>
+                Search your personal knowledge naturally.
+            </p>
+
+        </div>
+
+
+        <div class="suggestions">
+
+            <button data-query="Show all my certificates">
+                Show all my certificates
+            </button>
+
+            <button data-query="Show my AI projects">
+                Show my AI projects
+            </button>
+
+            <button data-query="Which projects use Python?">
+                Which projects use Python?
+            </button>
+
+            <button data-query="Show my internship experience">
+                Show my internships
+            </button>
+
+        </div>
+
+
+        <section class="chat-box">
+
+            <div id="chatMessages" class="chat-messages">
+
+                <div class="assistant-message">
+                    Hi! Ask me about your certificates,
+                    projects, internships or skills.
+                </div>
+
+            </div>
+
+
+            <form id="assistantForm" class="chat-input">
+
+                <input type="text" id="assistantInput" placeholder="Ask something about your journey..."
+                    autocomplete="off">
+
+                <button type="submit">
+                    →
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <script src="/js/api.js"></script>
+    <script src="/js/assistant.js"></script>
+
+</body>
+
+</html>

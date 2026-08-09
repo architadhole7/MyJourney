@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard — MyJourney</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/dashboard.css">
+
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <a href="/index.html" class="brand">
+            <span class="brand-mark">M</span>
+            <span>MyJourney</span>
+        </a>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="documents.html">Documents</a>
+            <a href="timeline.html">Journey</a>
+            <a href="assistant.html">Assistant</a>
+        </nav>
+
+        <a href="upload.html" class="nav-button">
+            Add Document
+        </a>
+
+    </header>
+
+
+    <main class="dashboard">
+
+        <div class="dashboard-heading">
+
+            <div>
+                <span class="eyebrow">OVERVIEW</span>
+
+                <h1>Your journey.</h1>
+
+                <p>
+                    A growing picture of your academic and professional identity.
+                </p>
+            </div>
+
+            <a href="upload.html" class="primary-button">
+                + Add Document
+            </a>
+
+        </div>
+
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <span>Documents</span>
+                <strong id="documentCount">—</strong>
+            </div>
+
+            <div class="stat-card">
+                <span>Certificates</span>
+                <strong>—</strong>
+            </div>
+
+            <div class="stat-card">
+                <span>Projects</span>
+                <strong>—</strong>
+            </div>
+
+            <div class="stat-card">
+                <span>Internships</span>
+                <strong>—</strong>
+            </div>
+
+        </section>
+
+
+        <section class="dashboard-grid">
+
+            <div class="dashboard-card">
+
+                <div class="card-heading">
+                    <div>
+                        <span class="eyebrow">JOURNEY</span>
+                        <h2>Your growth</h2>
+                    </div>
+
+                    <a href="timeline.html">View all →</a>
+                </div>
+
+                <div class="mini-timeline">
+
+                    <div>
+                        <span></span>
+                        <p>
+                            Upload documents to begin building your journey.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="dashboard-card assistant-preview">
+
+                <span class="eyebrow">SMART RETRIEVAL</span>
+
+                <h2>Ask your journey.</h2>
+
+                <p>
+                    Find your certificates, projects and experiences
+                    using natural language.
+                </p>
+
+                <a href="assistant.html" class="secondary-button">
+                    Open Assistant
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="/js/api.js"></script>
+    <script src="/js/dashboard.js"></script>
+
+</body>
+
+</html>

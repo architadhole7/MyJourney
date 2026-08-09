@@ -1,0 +1,10 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+
+# Local uploaded documents
+backend/data/uploads/
+
+# Local SQLite database
+backend/myjourney.db
